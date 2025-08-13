@@ -1,0 +1,15 @@
+ipykernel
+python-dotenv
+langchain_community
+langchain
+beautifulsoup4
+langchain-text-splitters
+langchain-openai
+chromadb
+sentence_transformers
+langchain-huggingface
+faiss-cpu
+chromadb
+langchain_chroma
+streamlit
+
